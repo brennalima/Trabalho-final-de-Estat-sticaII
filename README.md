@@ -46,4 +46,4 @@ python analise.py
 
 ## Observação
 
-Os nomes dos arquivos e os caminhos dos dados devem corresponder à estrutura utilizada no projeto.
+Mantenha os nomes das pastas e dos arquivos conforme indicado no código para que o python consiga localizar a base de dados.
